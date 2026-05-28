@@ -1,0 +1,31 @@
+# Local environment files
+config/local.php
+*.local.php
+.env
+.env.*
+
+# WordPress local setup secrets and repair helpers
+setup-blog/wp-config.php
+setup-blog/install-blog.php
+setup-blog/deactivate-wpforms.php
+fix-owner.php
+makeowner.php
+disable2fa.php
+
+# Local/generated backups
+.codex_htdocs_backup/
+*.bak
+*.backup
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime/cache/dependencies
+vendor/
+node_modules/
+uploads/
+cache/
